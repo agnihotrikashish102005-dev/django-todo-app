@@ -61,6 +61,11 @@ SQLite Database
 
 ### Update Task
 ![Update Task](screenshots/update_page.png)
+## JWT Authentication
+
+Login endpoint `/api/token/` returns access and refresh JWT tokens:
+
+![JWT Token Response](screenshots/jwt_token_response.png)
 
 ## Project Structure
 
